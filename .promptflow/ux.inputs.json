@@ -1,0 +1,22 @@
+{
+  "chat_list": [
+    {
+      "name": "default",
+      "inputs": {
+        "question": "What is the capital of Australia?",
+        "chat_history": [
+          {
+            "inputs": {
+              "question": "What is the capital of Australia?"
+            },
+            "outputs": {
+              "answer": "The capital of Australia is Canberra. It was established as the capital following the federation of the Australian colonies and was chosen as a compromise between the two largest cities, Melbourne and Sydney. Canberra was formally named in 1913 and is located in the Australian Capital Territory.\n\nSOURCES: https://en.wikipedia.org/w/index.php?search=capital of Australia"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "prompty_chat_list": [],
+  "init": {}
+}

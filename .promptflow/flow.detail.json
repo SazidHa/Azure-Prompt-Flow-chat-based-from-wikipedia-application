@@ -1,0 +1,305 @@
+{
+  "flow_runs": [
+    {
+      "run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_0",
+      "status": "Completed",
+      "error": null,
+      "inputs": {
+        "chat_history": [
+          {
+            "inputs": {
+              "question": "What is ChatGPT?"
+            },
+            "outputs": {
+              "answer": "ChatGPT is a chatbot product developed by OpenAI. It is powered by the Generative Pre-trained Transformer (GPT) series of language models, with GPT-4 being the latest version. ChatGPT uses natural language processing to generate responses to user inputs in a conversational manner. It was released as ChatGPT Plus, a premium version, which provides enhanced features and access to the GPT-4 based version of OpenAI's API. ChatGPT allows users to interact and have conversations with the language model, utilizing both text and image inputs. It is designed to be more reliable, creative, and capable of handling nuanced instructions compared to previous versions. However, it is important to note that while GPT-4 improves upon its predecessors, it still retains some of the same limitations and challenges."
+            }
+          }
+        ],
+        "question": "What is the difference between this model and previous neural network?"
+      },
+      "output": {
+        "answer": "The key difference between ChatGPT (based on the GPT model) and previous neural network architectures lies in the use of the transformer architecture and the approach to pre-training. \n\n1. **Transformer Architecture**: ChatGPT utilizes a transformer architecture, which is designed to handle sequential data, making it particularly effective for natural language processing tasks. This architecture allows the model to understand context and relationships between words in a way that traditional recurrent neural networks (RNNs) and convolutional neural networks (CNNs) could not, leading to improvements in performance.\n\n2. **Generative Pre-training**: ChatGPT is based on generative pre-trained transformers (GPTs), which are first trained on large datasets of unlabeled text to learn language patterns (pre-training phase). This self-supervised learning enables the model to generate coherent and contextually relevant text. In contrast, many traditional models were often trained on labeled data for specific tasks, limiting their flexibility.\n\n3. **Scalability and Performance**: The"
+      },
+      "metrics": null,
+      "request": null,
+      "parent_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43",
+      "root_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43",
+      "source_run_id": null,
+      "flow_id": "chat_with_wikipedia",
+      "start_time": "2026-04-22T15:48:11.643500Z",
+      "end_time": "2026-04-22T15:48:18.678382Z",
+      "index": 0,
+      "api_calls": [
+        {
+          "name": "flow",
+          "node_name": "flow",
+          "type": "Flow",
+          "start_time": 1776836891.6435,
+          "end_time": 1776836898.678382,
+          "children": [],
+          "system_metrics": {
+            "duration": 7.034882,
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0
+          },
+          "inputs": {
+            "chat_history": [
+              {
+                "inputs": {
+                  "question": "What is ChatGPT?"
+                },
+                "outputs": {
+                  "answer": "ChatGPT is a chatbot product developed by OpenAI. It is powered by the Generative Pre-trained Transformer (GPT) series of language models, with GPT-4 being the latest version. ChatGPT uses natural language processing to generate responses to user inputs in a conversational manner. It was released as ChatGPT Plus, a premium version, which provides enhanced features and access to the GPT-4 based version of OpenAI's API. ChatGPT allows users to interact and have conversations with the language model, utilizing both text and image inputs. It is designed to be more reliable, creative, and capable of handling nuanced instructions compared to previous versions. However, it is important to note that while GPT-4 improves upon its predecessors, it still retains some of the same limitations and challenges."
+                }
+              }
+            ],
+            "question": "What is the difference between this model and previous neural network?"
+          },
+          "output": {
+            "answer": "The key difference between ChatGPT (based on the GPT model) and previous neural network architectures lies in the use of the transformer architecture and the approach to pre-training. \n\n1. **Transformer Architecture**: ChatGPT utilizes a transformer architecture, which is designed to handle sequential data, making it particularly effective for natural language processing tasks. This architecture allows the model to understand context and relationships between words in a way that traditional recurrent neural networks (RNNs) and convolutional neural networks (CNNs) could not, leading to improvements in performance.\n\n2. **Generative Pre-training**: ChatGPT is based on generative pre-trained transformers (GPTs), which are first trained on large datasets of unlabeled text to learn language patterns (pre-training phase). This self-supervised learning enables the model to generate coherent and contextually relevant text. In contrast, many traditional models were often trained on labeled data for specific tasks, limiting their flexibility.\n\n3. **Scalability and Performance**: The"
+          },
+          "error": null
+        }
+      ],
+      "name": "",
+      "description": "",
+      "tags": null,
+      "system_metrics": {
+        "duration": 7.034882,
+        "prompt_tokens": 0,
+        "completion_tokens": 0,
+        "total_tokens": 0
+      },
+      "result": {
+        "answer": "The key difference between ChatGPT (based on the GPT model) and previous neural network architectures lies in the use of the transformer architecture and the approach to pre-training. \n\n1. **Transformer Architecture**: ChatGPT utilizes a transformer architecture, which is designed to handle sequential data, making it particularly effective for natural language processing tasks. This architecture allows the model to understand context and relationships between words in a way that traditional recurrent neural networks (RNNs) and convolutional neural networks (CNNs) could not, leading to improvements in performance.\n\n2. **Generative Pre-training**: ChatGPT is based on generative pre-trained transformers (GPTs), which are first trained on large datasets of unlabeled text to learn language patterns (pre-training phase). This self-supervised learning enables the model to generate coherent and contextually relevant text. In contrast, many traditional models were often trained on labeled data for specific tasks, limiting their flexibility.\n\n3. **Scalability and Performance**: The"
+      },
+      "upload_metrics": false,
+      "otel_trace_id": null,
+      "message_format": "basic"
+    }
+  ],
+  "node_runs": [
+    {
+      "node": "extract_query_from_question",
+      "flow_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43",
+      "run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_extract_query_from_question_0",
+      "status": "Completed",
+      "inputs": {
+        "deployment_name": "gpt-4o-mini",
+        "temperature": 0.7,
+        "top_p": 1.0,
+        "max_tokens": 256,
+        "response_format": {
+          "type": "text"
+        },
+        "question": "What is the difference between this model and previous neural network?",
+        "chat_history": [
+          {
+            "inputs": {
+              "question": "What is ChatGPT?"
+            },
+            "outputs": {
+              "answer": "ChatGPT is a chatbot product developed by OpenAI. It is powered by the Generative Pre-trained Transformer (GPT) series of language models, with GPT-4 being the latest version. ChatGPT uses natural language processing to generate responses to user inputs in a conversational manner. It was released as ChatGPT Plus, a premium version, which provides enhanced features and access to the GPT-4 based version of OpenAI's API. ChatGPT allows users to interact and have conversations with the language model, utilizing both text and image inputs. It is designed to be more reliable, creative, and capable of handling nuanced instructions compared to previous versions. However, it is important to note that while GPT-4 improves upon its predecessors, it still retains some of the same limitations and challenges."
+            }
+          }
+        ],
+        "_inputs_to_escape": [
+          "question",
+          "chat_history"
+        ]
+      },
+      "output": "differences between ChatGPT and previous neural network models",
+      "metrics": null,
+      "error": null,
+      "parent_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_0",
+      "start_time": "2026-04-22T15:48:11.646008Z",
+      "end_time": "2026-04-22T15:48:12.495637Z",
+      "index": 0,
+      "api_calls": [],
+      "cached_run_id": null,
+      "cached_flow_run_id": null,
+      "logs": {
+        "stdout": "",
+        "stderr": ""
+      },
+      "system_metrics": {
+        "duration": 0.849629
+      },
+      "result": "differences between ChatGPT and previous neural network models",
+      "message_format": "basic"
+    },
+    {
+      "node": "get_wiki_url",
+      "flow_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43",
+      "run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_get_wiki_url_0",
+      "status": "Completed",
+      "inputs": {
+        "entity": "differences between ChatGPT and previous neural network models",
+        "count": 2
+      },
+      "output": [
+        "https://en.wikipedia.org/w/index.php?search=ChatGPT",
+        "https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer "
+      ],
+      "metrics": null,
+      "error": null,
+      "parent_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_0",
+      "start_time": "2026-04-22T15:48:12.496637Z",
+      "end_time": "2026-04-22T15:48:14.336528Z",
+      "index": 0,
+      "api_calls": [],
+      "cached_run_id": null,
+      "cached_flow_run_id": null,
+      "logs": {
+        "stdout": "[2026-04-22T15:48:14+0000] Could not find differences between ChatGPT and previous neural network models. Similar ententity: ['ChatGPT', 'Generative pre-trained transformer '].\n",
+        "stderr": ""
+      },
+      "system_metrics": {
+        "duration": 1.839891
+      },
+      "result": [
+        "https://en.wikipedia.org/w/index.php?search=ChatGPT",
+        "https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer "
+      ],
+      "message_format": "basic"
+    },
+    {
+      "node": "search_result_from_url",
+      "flow_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43",
+      "run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_search_result_from_url_0",
+      "status": "Completed",
+      "inputs": {
+        "url_list": [
+          "https://en.wikipedia.org/w/index.php?search=ChatGPT",
+          "https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer "
+        ],
+        "count": 10
+      },
+      "output": [
+        [
+          "https://en.wikipedia.org/w/index.php?search=ChatGPT",
+          "ChatGPT is a generative artificial intelligence chatbot developed by OpenAI. It was released in November 2022. It uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts. It is credited with accelerating the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI).[4] OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts.. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.[5][6] It has been lauded for its potential to transform numerous professional fields, and has instigated public debate about the nature of creativity and the future of knowledge work.. The chatbot has also been criticized for its limitations and potential for unethical use. It can generate plausible-sounding but incorrect or nonsensical answers, known as hallucinations. Biases in its training data have been reflected in its responses. The chatbot can facilitate academic dishonesty, generate misinformation, and create malicious code."
+        ],
+        [
+          "https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer ",
+          "A generative pre-trained transformer (GPT) is a type of large language model (LLM)[1][2][3] that is widely used in generative artificial intelligence chatbots.[4][5] GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.[2][3]. OpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018.[6] The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.. GPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio.[7] To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.. During the 2010s, improved machine learning algorithms, more powerful computers, and an increase in the amount of digitized material allowed for an AI boom.[8]. Separately, the concept of generative pre-training (GP) was a long-established technique in machine learning. GP is a form of self-supervised learning wherein a model is first trained on a large, unlabeled dataset (the \"pre-training\" step) to learn to generate data points."
+        ]
+      ],
+      "metrics": null,
+      "error": null,
+      "parent_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_0",
+      "start_time": "2026-04-22T15:48:14.337528Z",
+      "end_time": "2026-04-22T15:48:16.208824Z",
+      "index": 0,
+      "api_calls": [],
+      "cached_run_id": null,
+      "cached_flow_run_id": null,
+      "logs": {
+        "stdout": "",
+        "stderr": ""
+      },
+      "system_metrics": {
+        "duration": 1.871296
+      },
+      "result": [
+        [
+          "https://en.wikipedia.org/w/index.php?search=ChatGPT",
+          "ChatGPT is a generative artificial intelligence chatbot developed by OpenAI. It was released in November 2022. It uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts. It is credited with accelerating the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI).[4] OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts.. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.[5][6] It has been lauded for its potential to transform numerous professional fields, and has instigated public debate about the nature of creativity and the future of knowledge work.. The chatbot has also been criticized for its limitations and potential for unethical use. It can generate plausible-sounding but incorrect or nonsensical answers, known as hallucinations. Biases in its training data have been reflected in its responses. The chatbot can facilitate academic dishonesty, generate misinformation, and create malicious code."
+        ],
+        [
+          "https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer ",
+          "A generative pre-trained transformer (GPT) is a type of large language model (LLM)[1][2][3] that is widely used in generative artificial intelligence chatbots.[4][5] GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.[2][3]. OpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018.[6] The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.. GPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio.[7] To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.. During the 2010s, improved machine learning algorithms, more powerful computers, and an increase in the amount of digitized material allowed for an AI boom.[8]. Separately, the concept of generative pre-training (GP) was a long-established technique in machine learning. GP is a form of self-supervised learning wherein a model is first trained on a large, unlabeled dataset (the \"pre-training\" step) to learn to generate data points."
+        ]
+      ],
+      "message_format": "basic"
+    },
+    {
+      "node": "process_search_result",
+      "flow_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43",
+      "run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_process_search_result_0",
+      "status": "Completed",
+      "inputs": {
+        "search_result": [
+          [
+            "https://en.wikipedia.org/w/index.php?search=ChatGPT",
+            "ChatGPT is a generative artificial intelligence chatbot developed by OpenAI. It was released in November 2022. It uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts. It is credited with accelerating the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI).[4] OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts.. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.[5][6] It has been lauded for its potential to transform numerous professional fields, and has instigated public debate about the nature of creativity and the future of knowledge work.. The chatbot has also been criticized for its limitations and potential for unethical use. It can generate plausible-sounding but incorrect or nonsensical answers, known as hallucinations. Biases in its training data have been reflected in its responses. The chatbot can facilitate academic dishonesty, generate misinformation, and create malicious code."
+          ],
+          [
+            "https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer ",
+            "A generative pre-trained transformer (GPT) is a type of large language model (LLM)[1][2][3] that is widely used in generative artificial intelligence chatbots.[4][5] GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.[2][3]. OpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018.[6] The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.. GPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio.[7] To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.. During the 2010s, improved machine learning algorithms, more powerful computers, and an increase in the amount of digitized material allowed for an AI boom.[8]. Separately, the concept of generative pre-training (GP) was a long-established technique in machine learning. GP is a form of self-supervised learning wherein a model is first trained on a large, unlabeled dataset (the \"pre-training\" step) to learn to generate data points."
+          ]
+        ]
+      },
+      "output": "Content: ChatGPT is a generative artificial intelligence chatbot developed by OpenAI. It was released in November 2022. It uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts. It is credited with accelerating the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI).[4] OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts.. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.[5][6] It has been lauded for its potential to transform numerous professional fields, and has instigated public debate about the nature of creativity and the future of knowledge work.. The chatbot has also been criticized for its limitations and potential for unethical use. It can generate plausible-sounding but incorrect or nonsensical answers, known as hallucinations. Biases in its training data have been reflected in its responses. The chatbot can facilitate academic dishonesty, generate misinformation, and create malicious code.\nSource: https://en.wikipedia.org/w/index.php?search=ChatGPT\n\nContent: A generative pre-trained transformer (GPT) is a type of large language model (LLM)[1][2][3] that is widely used in generative artificial intelligence chatbots.[4][5] GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.[2][3]. OpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018.[6] The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.. GPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio.[7] To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.. During the 2010s, improved machine learning algorithms, more powerful computers, and an increase in the amount of digitized material allowed for an AI boom.[8]. Separately, the concept of generative pre-training (GP) was a long-established technique in machine learning. GP is a form of self-supervised learning wherein a model is first trained on a large, unlabeled dataset (the \"pre-training\" step) to learn to generate data points.\nSource: https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer ",
+      "metrics": null,
+      "error": null,
+      "parent_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_0",
+      "start_time": "2026-04-22T15:48:16.210332Z",
+      "end_time": "2026-04-22T15:48:16.210332Z",
+      "index": 0,
+      "api_calls": [],
+      "cached_run_id": null,
+      "cached_flow_run_id": null,
+      "logs": {
+        "stdout": "",
+        "stderr": ""
+      },
+      "system_metrics": {
+        "duration": 0.0
+      },
+      "result": "Content: ChatGPT is a generative artificial intelligence chatbot developed by OpenAI. It was released in November 2022. It uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts. It is credited with accelerating the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI).[4] OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts.. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.[5][6] It has been lauded for its potential to transform numerous professional fields, and has instigated public debate about the nature of creativity and the future of knowledge work.. The chatbot has also been criticized for its limitations and potential for unethical use. It can generate plausible-sounding but incorrect or nonsensical answers, known as hallucinations. Biases in its training data have been reflected in its responses. The chatbot can facilitate academic dishonesty, generate misinformation, and create malicious code.\nSource: https://en.wikipedia.org/w/index.php?search=ChatGPT\n\nContent: A generative pre-trained transformer (GPT) is a type of large language model (LLM)[1][2][3] that is widely used in generative artificial intelligence chatbots.[4][5] GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.[2][3]. OpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018.[6] The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.. GPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio.[7] To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.. During the 2010s, improved machine learning algorithms, more powerful computers, and an increase in the amount of digitized material allowed for an AI boom.[8]. Separately, the concept of generative pre-training (GP) was a long-established technique in machine learning. GP is a form of self-supervised learning wherein a model is first trained on a large, unlabeled dataset (the \"pre-training\" step) to learn to generate data points.\nSource: https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer ",
+      "message_format": "basic"
+    },
+    {
+      "node": "augmented_chat",
+      "flow_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43",
+      "run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_augmented_chat_0",
+      "status": "Completed",
+      "inputs": {
+        "deployment_name": "gpt-4o-mini",
+        "temperature": 0.8,
+        "top_p": 1.0,
+        "max_tokens": 200,
+        "response_format": {
+          "type": "text"
+        },
+        "question": "What is the difference between this model and previous neural network?",
+        "chat_history": [
+          {
+            "inputs": {
+              "question": "What is ChatGPT?"
+            },
+            "outputs": {
+              "answer": "ChatGPT is a chatbot product developed by OpenAI. It is powered by the Generative Pre-trained Transformer (GPT) series of language models, with GPT-4 being the latest version. ChatGPT uses natural language processing to generate responses to user inputs in a conversational manner. It was released as ChatGPT Plus, a premium version, which provides enhanced features and access to the GPT-4 based version of OpenAI's API. ChatGPT allows users to interact and have conversations with the language model, utilizing both text and image inputs. It is designed to be more reliable, creative, and capable of handling nuanced instructions compared to previous versions. However, it is important to note that while GPT-4 improves upon its predecessors, it still retains some of the same limitations and challenges."
+            }
+          }
+        ],
+        "contexts": "Content: ChatGPT is a generative artificial intelligence chatbot developed by OpenAI. It was released in November 2022. It uses large language models—specifically generative pre-trained transformers (GPTs)—to generate text, speech, and images in response to user prompts. It is credited with accelerating the AI boom, an ongoing period marked by rapid investment and public attention toward the field of artificial intelligence (AI).[4] OpenAI operates the service on a freemium model. Users can interact with ChatGPT through text, audio, and image prompts.. ChatGPT was quickly adopted, reaching 100 million monthly active users two months after its release and 900 million weekly active users in February 2026.[5][6] It has been lauded for its potential to transform numerous professional fields, and has instigated public debate about the nature of creativity and the future of knowledge work.. The chatbot has also been criticized for its limitations and potential for unethical use. It can generate plausible-sounding but incorrect or nonsensical answers, known as hallucinations. Biases in its training data have been reflected in its responses. The chatbot can facilitate academic dishonesty, generate misinformation, and create malicious code.\nSource: https://en.wikipedia.org/w/index.php?search=ChatGPT\n\nContent: A generative pre-trained transformer (GPT) is a type of large language model (LLM)[1][2][3] that is widely used in generative artificial intelligence chatbots.[4][5] GPTs are based on a deep learning architecture called the transformer. They are pre-trained on large datasets of unlabeled content, and able to generate novel content.[2][3]. OpenAI was the first to apply generative pre-training to the transformer architecture, introducing the GPT-1 model in 2018.[6] The company has since released many bigger GPT models. The chatbot ChatGPT, released in late 2022 (using GPT-3.5), was followed by many competitor chatbots using their own generative pre-trained transformers to generate text, such as Gemini, DeepSeek and Claude.. GPTs are primarily used to generate text, but can be trained to generate other kinds of data. For example, GPT-4o can process and generate text, images and audio.[7] To improve performance on complex tasks, some GPTs, such as OpenAI o3, allocate more computation time analyzing the problem before generating an output, and are called reasoning models. In 2025, GPT-5 was released with a router that automatically selects whether to use a faster model or slower reasoning model based on the provided task.. During the 2010s, improved machine learning algorithms, more powerful computers, and an increase in the amount of digitized material allowed for an AI boom.[8]. Separately, the concept of generative pre-training (GP) was a long-established technique in machine learning. GP is a form of self-supervised learning wherein a model is first trained on a large, unlabeled dataset (the \"pre-training\" step) to learn to generate data points.\nSource: https://en.wikipedia.org/w/index.php?search=Generative pre-trained transformer ",
+        "_inputs_to_escape": [
+          "question",
+          "chat_history"
+        ]
+      },
+      "output": "The key difference between ChatGPT (based on the GPT model) and previous neural network architectures lies in the use of the transformer architecture and the approach to pre-training. \n\n1. **Transformer Architecture**: ChatGPT utilizes a transformer architecture, which is designed to handle sequential data, making it particularly effective for natural language processing tasks. This architecture allows the model to understand context and relationships between words in a way that traditional recurrent neural networks (RNNs) and convolutional neural networks (CNNs) could not, leading to improvements in performance.\n\n2. **Generative Pre-training**: ChatGPT is based on generative pre-trained transformers (GPTs), which are first trained on large datasets of unlabeled text to learn language patterns (pre-training phase). This self-supervised learning enables the model to generate coherent and contextually relevant text. In contrast, many traditional models were often trained on labeled data for specific tasks, limiting their flexibility.\n\n3. **Scalability and Performance**: The",
+      "metrics": null,
+      "error": null,
+      "parent_run_id": "66f4b46d-618d-4e3c-9c7d-7812fd5a1b43_0",
+      "start_time": "2026-04-22T15:48:16.211338Z",
+      "end_time": "2026-04-22T15:48:18.677343Z",
+      "index": 0,
+      "api_calls": [],
+      "cached_run_id": null,
+      "cached_flow_run_id": null,
+      "logs": {
+        "stdout": "",
+        "stderr": ""
+      },
+      "system_metrics": {
+        "duration": 2.466005
+      },
+      "result": "The key difference between ChatGPT (based on the GPT model) and previous neural network architectures lies in the use of the transformer architecture and the approach to pre-training. \n\n1. **Transformer Architecture**: ChatGPT utilizes a transformer architecture, which is designed to handle sequential data, making it particularly effective for natural language processing tasks. This architecture allows the model to understand context and relationships between words in a way that traditional recurrent neural networks (RNNs) and convolutional neural networks (CNNs) could not, leading to improvements in performance.\n\n2. **Generative Pre-training**: ChatGPT is based on generative pre-trained transformers (GPTs), which are first trained on large datasets of unlabeled text to learn language patterns (pre-training phase). This self-supervised learning enables the model to generate coherent and contextually relevant text. In contrast, many traditional models were often trained on labeled data for specific tasks, limiting their flexibility.\n\n3. **Scalability and Performance**: The",
+      "message_format": "basic"
+    }
+  ]
+}
